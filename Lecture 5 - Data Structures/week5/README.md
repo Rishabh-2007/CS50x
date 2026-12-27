@@ -1,5 +1,3 @@
-[cs50x_week_5_readme.md](https://github.com/user-attachments/files/36891557/cs50x_week_5_readme.md)
-
 # 🏗️ CS50x – Week 5: Data Structures
 ### Harvard University's Introduction to Linked Lists, Trees, Hash Tables, and Tries
 
