@@ -1,5 +1,3 @@
-[cs50x_week_4_readme.md](https://github.com/user-attachments/files/36891549/cs50x_week_4_readme.md)
-
 # 📚 CS50x – Week 4: Memory
 ### Harvard University's Introduction to Pointers, Memory Management, and File I/O
 
