@@ -1,4 +1,3 @@
-[cs50x_week_3_readme.md](https://github.com/user-attachments/files/36891491/cs50x_week_3_readme.md)
 # 📚 CS50x – Week 3: Algorithms
 ### Harvard University's Introduction to Searching, Sorting, and Recursion
 
