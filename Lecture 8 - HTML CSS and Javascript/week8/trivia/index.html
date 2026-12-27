@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+            // for the MCQ
+            function checkCapital(content){
+                const cPlaceholder = document.getElementById("correctCapital")
+                if (content.innerText != "Delhi"){
+                    content.style.background = "red";
+                    cPlaceholder.innerText = "Incorrect";
+                } else {
+                    content.style.background = "green";
+                    cPlaceholder.innerText = "correct";
+                }
+            }
+
+            // for free response
+            function checkSmart(){
+                const correctP = document.getElementById("correctResponse");
+                const freeresponseAns = document.getElementById("freeresponse");
+
+                if (freeresponseAns.value != "Elon Musk"){
+                    correctP.innerText = "Incorrect";
+                    freeresponseAns.style.background = "red";
+                } else {
+                    correctP.innerText = "Correct";
+                    freeresponseAns.style.background = "green";
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- TODO: Add multiple choice question here -->
+                 <h3>What is the capital of INDIA</h3>
+                 <p id="correctCapital"></p>
+                 <button onclick="checkCapital(this)">Mumbai</button>
+                 <button onclick="checkCapital(this)">Delhi</button>
+                 <button onclick="checkCapital(this)">Bangalore</button>
+                 <button onclick="checkCapital(this)">Surat</button>
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                 <h3>Who is World's Richest person?</h3>
+                 <p id ="correctResponse"></p>
+                 <form>
+                    <input type = "text" id = "freeresponse">
+                 </form>
+                 <button onclick="checkSmart()">Check Answer </button>
+            </div>
+        </div>
+    </body>
+</html>
